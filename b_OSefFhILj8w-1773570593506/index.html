@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusServices - Find Trusted Local Services Near Your Campus</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="index.html" class="logo">CampusServices</a>
+            </div>
+            <div class="navbar-center">
+                <div class="search-wrapper">
+                    <input type="text" class="navbar-search" placeholder="Search services near you">
+                    <button class="search-btn">🔍</button>
+                </div>
+            </div>
+            <div class="navbar-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="add-service.html">Add Service</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="signup.html">Signup</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="add-service.html">Add Service</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Signup</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Trusted Services Near Your Campus</h1>
+            <p>Discover laptop repair, laundry, food, tutors and more near your college.</p>
+            <div class="hero-search">
+                <input type="text" placeholder="What service are you looking for?" id="heroSearch">
+                <button class="btn btn-primary">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Buttons -->
+    <section class="categories-section">
+        <div class="container">
+            <h2>Browse by Category</h2>
+            <div class="category-buttons">
+                <button class="category-btn" data-category="Laptop Repair">💻 Laptop Repair</button>
+                <button class="category-btn" data-category="Laundry">👔 Laundry</button>
+                <button class="category-btn" data-category="Tiffin Service">🍱 Tiffin Service</button>
+                <button class="category-btn" data-category="Printing">🖨️ Printing</button>
+                <button class="category-btn" data-category="Tutors">📚 Tutors</button>
+                <button class="category-btn" data-category="Bike Repair">🚲 Bike Repair</button>
+                <button class="category-btn" data-category="PG Rooms">🏠 PG Rooms</button>
+                <button class="category-btn" data-category="Room Cleaning">🧹 Room Cleaning</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Categories Section -->
+    <section class="popular-categories">
+        <div class="container">
+            <h2>Popular Categories</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Laptop Repair</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">👔</div>
+                    <h3>Laundry</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🍱</div>
+                    <h3>Tiffin Service</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🖨️</div>
+                    <h3>Printing</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">📚</div>
+                    <h3>Tutors</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🚲</div>
+                    <h3>Bike Repair</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🏠</div>
+                    <h3>PG Rooms</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🧹</div>
+                    <h3>Room Cleaning</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nearby Services Section -->
+    <section class="nearby-services">
+        <div class="container">
+            <h2>Services Near You</h2>
+            <div class="services-grid" id="servicesGrid"></div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Search Service</h3>
+                    <p>Find the service you need with our easy search feature</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>View Details</h3>
+                    <p>Check ratings, reviews, and contact information</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Contact Provider</h3>
+                    <p>Get in touch directly through phone or message</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CampusServices</h3>
+                    <p>Your trusted platform for local college services.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="add-service.html">Add Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: support@campusservices.com</p>
+                    <p>Phone: 1-800-CAMPUS-1</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CampusServices. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/services.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

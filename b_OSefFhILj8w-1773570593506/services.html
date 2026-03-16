@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - CampusServices</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="index.html" class="logo">CampusServices</a>
+            </div>
+            <div class="navbar-center">
+                <div class="search-wrapper">
+                    <input type="text" class="navbar-search" placeholder="Search services near you" id="navSearch">
+                    <button class="search-btn">🔍</button>
+                </div>
+            </div>
+            <div class="navbar-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="add-service.html">Add Service</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="signup.html">Signup</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="add-service.html">Add Service</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Signup</a></li>
+        </ul>
+    </div>
+
+    <div class="services-container">
+        <!-- Sidebar Filters -->
+        <aside class="filters-sidebar">
+            <h3>Filters</h3>
+            
+            <div class="filter-group">
+                <h4>Category</h4>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="Laptop Repair" class="category-filter"> Laptop Repair</label>
+                    <label><input type="checkbox" value="Laundry" class="category-filter"> Laundry</label>
+                    <label><input type="checkbox" value="Tiffin Service" class="category-filter"> Tiffin Service</label>
+                    <label><input type="checkbox" value="Printing" class="category-filter"> Printing</label>
+                    <label><input type="checkbox" value="Tutors" class="category-filter"> Tutors</label>
+                    <label><input type="checkbox" value="Bike Repair" class="category-filter"> Bike Repair</label>
+                    <label><input type="checkbox" value="PG Rooms" class="category-filter"> PG Rooms</label>
+                    <label><input type="checkbox" value="Room Cleaning" class="category-filter"> Room Cleaning</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Rating</h4>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="5" class="rating-filter"> ⭐ 5 Stars</label>
+                    <label><input type="checkbox" value="4" class="rating-filter"> ⭐ 4+ Stars</label>
+                    <label><input type="checkbox" value="3" class="rating-filter"> ⭐ 3+ Stars</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Distance</h4>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="1" class="distance-filter"> Within 1 km</label>
+                    <label><input type="checkbox" value="3" class="distance-filter"> Within 3 km</label>
+                    <label><input type="checkbox" value="5" class="distance-filter"> Within 5 km</label>
+                </div>
+            </div>
+
+            <button class="btn btn-primary" id="resetFilters">Reset Filters</button>
+        </aside>
+
+        <!-- Services Grid -->
+        <main class="services-main">
+            <div class="search-bar">
+                <input type="text" id="serviceSearch" placeholder="Search services...">
+            </div>
+            <div class="services-grid" id="filteredServicesGrid"></div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CampusServices</h3>
+                    <p>Your trusted platform for local college services.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="add-service.html">Add Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: support@campusservices.com</p>
+                    <p>Phone: 1-800-CAMPUS-1</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CampusServices. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/services.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
